@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">TestProject</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="Login">Вход</string>
+    <string name="EnterPassword">Введите пароль</string>
+    <string name="Enter">Вход</string>
+    <string name="noAcc">Нет Аккаунта?</string>
+</resources>
