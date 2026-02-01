@@ -39,13 +39,20 @@ android {
 }
 
 dependencies {
-
+    implementation(project(":domain"))
+    implementation(project(":data"))
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.androidx.activity)
     implementation(libs.androidx.constraintlayout)
+    implementation(libs.androidx.navigation.fragment)
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.espresso.core)
+    implementation(libs.material.v1130)
+    implementation ("androidx.navigation:navigation-fragment-ktx:2.9.6")
+    implementation ("androidx.navigation:navigation-ui-ktx:2.9.6")
+    implementation ("io.insert-koin:koin-android:4.1.1")
+
 }

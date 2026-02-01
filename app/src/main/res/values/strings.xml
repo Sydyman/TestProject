@@ -6,4 +6,9 @@
     <string name="EnterPassword">Введите пароль</string>
     <string name="Enter">Вход</string>
     <string name="noAcc">Нет Аккаунта?</string>
+    <string name="main">Главная</string>
+    <string name="accaunt">Аккаунт</string>
+    <string name="favourite">Избранное</string>
+    <string name="update">По дате добавления</string>
+    <string name="course_details">У вас будет 7 видеоуроков в высоком качестве...\n\nСрок доступа к материалам сохраняется на 2 года.\n\nКроме теоретических материалов вас ждут тесты и практические задания.</string>
 </resources>
